@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>보경 · 포트폴리오</title>
+  <meta name="description" content="정보보안, 백엔드, 네트워크에 관심이 있는 보경의 포트폴리오입니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side">
+      <div class="side-top">
+        <h1>보경</h1>
+        <p class="field">정보보안 · 백엔드 · 네트워크</p>
+        <p class="lead">로그인 버튼을 누르면 서버에서는 어떤 일이 일어날까요?</p>
+        <nav class="toc" aria-label="섹션 이동">
+          <a href="#about" data-spy>소개</a>
+          <a href="#skills" data-spy>관심 주제와 도구</a>
+          <a href="#projects" data-spy>프로젝트</a>
+        </nav>
+      </div>
+      <div class="side-bottom">
+        <a href="https://github.com/NeQ404">GitHub · NeQ404</a>
+        <button type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">화면 전환</button>
+      </div>
+    </aside>
+    <main class="content">
+      <section id="about">
+        <h2>소개</h2>
+        <p class="prose">안녕하세요, 보경입니다. 로그인 요청 하나에도 제가 궁금해하는 세 분야가 담겨 있습니다. 요청이 어떤 경로로 서버에 도착하는지, 서버는 사용자를 어떻게 확인하고 어떤 데이터까지 보여 주는지 알고 싶습니다.</p>
+      </section>
+      <section id="skills">
+        <h2>관심 주제와 도구</h2>
+        <div class="skill-cols">
+          <div>
+            <h3>더 알아보고 싶은 주제</h3>
+            <ul class="pills learning">
+              <li>인증과 접근 권한</li>
+              <li>API 설계</li>
+              <li>네트워크 통신</li>
+            </ul>
+          </div>
+          <div>
+            <h3>이번 실습에서 쓴 도구</h3>
+            <ul class="pills">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Codex</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <h2>프로젝트</h2>
+        <div class="projects">
+          <article class="project">
+            <span class="period">2026</span>
+            <div>
+              <h3>개인 포트폴리오</h3>
+              <p>C&amp;C 오픈세션에서 만든 소개 페이지입니다. 실습용 사이드바 템플릿을 골라 제 관심 분야를 담았습니다.</p>
+              <ul class="pills small">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
