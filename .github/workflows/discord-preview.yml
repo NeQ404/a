@@ -1,0 +1,23 @@
+name: Discord 알림 미리보기
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 봇 테스트
+        run: python -X utf8 -m unittest test_discord_bot -v
+      - name: 저장소 시크릿으로 미리보기 실행
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python -X utf8 discord_bot.py
