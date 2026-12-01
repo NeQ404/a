@@ -1,0 +1,33 @@
+{
+  "title": "스팀 할인 소식",
+  "source_name": "Steam 한국 상점",
+  "source_url": "https://store.steampowered.com/?cc=kr&l=korean",
+  "license": null,
+  "items": [
+    {
+      "title": "SteamWorld Dig 2",
+      "detail": "현재가 2,050원 / 정상가 20,500원 / 할인 90%\n한국 역대 최저가: 미확인\n수집 시각(KST): 2026-12-01T19:59:22.2085335+09:00",
+      "url": "https://store.steampowered.com/app/571310/?cc=kr&l=korean"
+    },
+    {
+      "title": "Cruelty Squad",
+      "detail": "현재가 2,050원 / 정상가 20,500원 / 할인 90%\n한국 역대 최저가: 미확인\n수집 시각(KST): 2026-12-01T19:59:24.653074+09:00",
+      "url": "https://store.steampowered.com/app/1388770/?cc=kr&l=korean"
+    },
+    {
+      "title": "2064: Read Only Memories",
+      "detail": "현재가 1,100원 / 정상가 11,000원 / 할인 90%\n한국 역대 최저가: 미확인\n수집 시각(KST): 2026-12-01T19:59:26.8862174+09:00",
+      "url": "https://store.steampowered.com/app/330820/?cc=kr&l=korean"
+    },
+    {
+      "title": "SteamWorld Heist",
+      "detail": "현재가 1,550원 / 정상가 15,500원 / 할인 90%\n한국 역대 최저가: 미확인\n수집 시각(KST): 2026-12-01T19:59:29.1770854+09:00",
+      "url": "https://store.steampowered.com/app/322190/?cc=kr&l=korean"
+    },
+    {
+      "title": "Rogue Legacy",
+      "detail": "현재가 1,650원 / 정상가 16,500원 / 할인 90%\n한국 역대 최저가: 미확인\n수집 시각(KST): 2026-12-01T19:59:31.4113407+09:00",
+      "url": "https://store.steampowered.com/app/241600/?cc=kr&l=korean"
+    }
+  ]
+}
